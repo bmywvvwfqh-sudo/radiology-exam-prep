@@ -1,0 +1,5436 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>醫事放射師國考 — 血管攝影與介入診療技術精選題庫 (111–115年)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1e3a8a;
+    --primary-light: #3b82f6;
+    --primary-dark: #172554;
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text: #0f172a;
+    --text-light: #475569;
+    --border: #e2e8f0;
+    --success: #16a34a;
+    --success-bg: #f0fdf4;
+    --error: #dc2626;
+    --error-bg: #fef2f2;
+    --accent-angio: #be123c;
+    --accent-angio-bg: #ffe4e6;
+    --accent-cta: #1d4ed8;
+    --accent-cta-bg: #dbeafe;
+    --accent-mra: #6d28d9;
+    --accent-mra-bg: #ede9fe;
+    --accent-special: #0f766e;
+    --accent-special-bg: #ccfbf1;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.07), 0 4px 6px -4px rgb(0 0 0 / 0.07);
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f172a;
+    --card-bg: #1e293b;
+    --text: #f8fafc;
+    --text-light: #94a3b8;
+    --border: #334155;
+    --primary-light: #60a5fa;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.2), 0 2px 4px -2px rgb(0 0 0 / 0.2);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.3), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+    --success-bg: #052e16;
+    --error-bg: #450a0a;
+    --accent-angio-bg: #4c0519;
+    --accent-cta-bg: #1e3a8a;
+    --accent-mra-bg: #2e1065;
+    --accent-special-bg: #115e59;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', 'Noto Sans TC', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    transition: var(--transition);
+    padding-bottom: 60px;
+  }
+
+  /* Header Styles */
+  header {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, #1e40af 100%);
+    color: #ffffff;
+    padding: 40px 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+  }
+  header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  header h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.025em;
+  }
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  /* Theme Toggle & Controls */
+  .top-controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 16px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .theme-btn {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .theme-btn:hover {
+    border-color: var(--primary-light);
+    transform: translateY(-1px);
+  }
+
+  /* Stats Dashboard */
+  .dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    max-width: 1200px;
+    margin: 0 auto 32px auto;
+    padding: 0 24px;
+  }
+  .stat-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+  }
+  .stat-num {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-light);
+    margin-bottom: 4px;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    font-weight: 500;
+  }
+
+  /* Main Layout */
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 32px;
+  }
+
+  /* Sidebar Filters */
+  .sidebar {
+    position: sticky;
+    top: 24px;
+    height: fit-content;
+  }
+  .filter-box {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+  }
+  .filter-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 8px;
+    color: var(--primary-light);
+  }
+  .filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  .filter-group:last-child { margin-bottom: 0; }
+  .filter-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: var(--transition);
+  }
+  .filter-btn:hover {
+    background-color: var(--bg);
+    color: var(--primary-light);
+  }
+  .filter-btn.active {
+    background-color: var(--primary-light);
+    color: #ffffff;
+    font-weight: 600;
+  }
+  .filter-count {
+    background-color: rgba(0,0,0,0.06);
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .active .filter-count {
+    background-color: rgba(255,255,255,0.25);
+    color: #ffffff;
+  }
+
+  /* Search Bar */
+  .search-wrapper {
+    position: relative;
+    margin-bottom: 24px;
+  }
+  .search-input {
+    width: 100%;
+    padding: 14px 16px 14px 44px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background-color: var(--card-bg);
+    color: var(--text);
+    font-size: 0.95rem;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .search-input:focus {
+    outline: none;
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+  }
+  .search-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-light);
+    pointer-events: none;
+  }
+
+  /* Question Cards Area */
+  .questions-area {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .q-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+  }
+  .q-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-1px);
+  }
+  .q-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .q-meta {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--primary-light);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .badge {
+    padding: 4px 10px;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.025em;
+  }
+  .badge-angio { background-color: var(--accent-angio-bg); color: var(--accent-angio); }
+  .badge-cta { background-color: var(--accent-cta-bg); color: var(--accent-cta); }
+  .badge-mra { background-color: var(--accent-mra-bg); color: var(--accent-mra); }
+  .badge-special { background-color: var(--accent-special-bg); color: var(--accent-special); }
+
+  .q-body {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--text);
+  }
+
+  /* Diagrams */
+  .diagram-container {
+    margin-bottom: 24px;
+    background-color: #f1f5f9;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  [data-theme="dark"] .diagram-container {
+    background-color: #020617;
+  }
+  .diagram-img {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    transition: transform 0.3s;
+    cursor: zoom-in;
+  }
+  .diagram-img:hover {
+    transform: scale(1.02);
+  }
+
+  /* Options Layout */
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .opt-card {
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--card-bg);
+    transition: var(--transition);
+  }
+  .opt-card:hover {
+    border-color: var(--primary-light);
+    background-color: var(--bg);
+  }
+  .opt-prefix {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: var(--border);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    flex-shrink: 0;
+    transition: var(--transition);
+  }
+  .opt-card:hover .opt-prefix {
+    background-color: var(--primary-light);
+    color: #ffffff;
+  }
+
+  /* Answer Toggle Button */
+  .action-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+  }
+  .btn-ans {
+    background-color: var(--primary);
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+  }
+  .btn-ans:hover {
+    background-color: var(--primary-light);
+    transform: translateY(-1px);
+  }
+  
+  /* Interactive option states */
+  .opt-card.correct {
+    border-color: var(--success);
+    background-color: var(--success-bg);
+    color: var(--success);
+  }
+  .opt-card.correct .opt-prefix {
+    background-color: var(--success);
+    color: #ffffff;
+  }
+  .opt-card.wrong {
+    border-color: var(--error);
+    background-color: var(--error-bg);
+    color: var(--error);
+  }
+  .opt-card.wrong .opt-prefix {
+    background-color: var(--error);
+    color: #ffffff;
+  }
+
+  .ans-reveal {
+    display: none;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: var(--success-bg);
+    border: 1.5px dashed var(--success);
+    color: var(--success);
+    font-weight: 600;
+    font-size: 1.05rem;
+    align-items: center;
+    gap: 16px;
+    animation: fadeIn 0.3s ease-out;
+  }
+  .ans-reveal.visible {
+    display: flex;
+  }
+  .ans-badge {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--success);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    font-weight: 800;
+  }
+
+  /* Lightbox for diagrams */
+  .lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.85);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    cursor: zoom-out;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .lightbox.visible {
+    display: flex;
+    opacity: 1;
+  }
+  .lightbox-img {
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: contain;
+    border-radius: 8px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Print and responsive styles */
+  @media (max-width: 900px) {
+    .container {
+      grid-template-columns: 1fr;
+    }
+    .sidebar {
+      position: relative;
+      top: 0;
+    }
+  }
+
+  @media print {
+    body { background-color: #ffffff; color: #000000; }
+    header, .top-controls, .dashboard, .sidebar, .action-bar, .theme-btn { display: none !important; }
+    .container { display: block; padding: 0; }
+    .q-card { page-break-inside: avoid; border: none; border-bottom: 2px solid #e2e8f0; border-radius: 0; padding: 20px 0; box-shadow: none; }
+    .opt-card { border: 1px solid #cbd5e1; }
+    .ans-reveal { display: flex !important; border: 1px solid #16a34a; background-color: transparent !important; color: #16a34a; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>放射線診斷原理與技術學</h1>
+  <p>精選 111–115年 醫事放射師國家考試題目 — 血管攝影、介入性診療、CTA 與 MRA 主題題庫</p>
+</header>
+
+<div class="top-controls">
+  <button class="theme-btn" id="theme-toggle">
+    <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+    </svg>
+    切換深色模式
+  </button>
+</div>
+
+<div class="dashboard">
+  <div class="stat-card">
+    <div class="stat-num">105</div>
+    <div class="stat-label">總收錄題目數</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">40</div>
+    <div class="stat-label">傳統血管攝影與介入診療</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">14</div>
+    <div class="stat-label">電腦斷層血管攝影 (CTA)</div>
+  </div>
+  <div class="stat-card">
+    <div class="stat-num">8</div>
+    <div class="stat-label">磁振血管造影 (MRA)</div>
+  </div>
+</div>
+
+<div class="container">
+  <!-- Sidebar filters -->
+  <aside class="sidebar">
+    <div class="filter-box">
+      <h2 class="filter-title">篩選分類</h2>
+      <div class="filter-group" id="category-filters">
+        <button class="filter-btn active" data-category="ALL">
+          <span>顯示全部</span>
+          <span class="filter-count">105</span>
+        </button>
+        <button class="filter-btn" data-category="ANGIO">
+          <span>導管攝影與介入</span>
+          <span class="filter-count">40</span>
+        </button>
+        <button class="filter-btn" data-category="CTA">
+          <span>電腦斷層血管 (CTA)</span>
+          <span class="filter-count">14</span>
+        </button>
+        <button class="filter-btn" data-category="MRA">
+          <span>磁振血管 (MRA)</span>
+          <span class="filter-count">8</span>
+        </button>
+        <button class="filter-btn" data-category="SPECIAL">
+          <span>其他特殊攝影</span>
+          <span class="filter-count">43</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="filter-box">
+      <h2 class="filter-title">篩選年份</h2>
+      <div class="filter-group" id="year-filters">
+        <button class="filter-btn active" data-year="ALL">顯示全部</button>
+        <button class="filter-btn" data-year="115">115 年</button>
+        <button class="filter-btn" data-year="114">114 年</button>
+        <button class="filter-btn" data-year="113">113 年</button>
+        <button class="filter-btn" data-year="112">112 年</button>
+        <button class="filter-btn" data-year="111">111 年</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Questions Display Area -->
+  <main style="flex: 1;">
+    <div class="search-wrapper">
+      <svg class="search-icon" width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+      </svg>
+      <input type="text" class="search-input" id="search-bar" placeholder="輸入關鍵字搜尋題目（如：Simmons、栓塞、導管...）">
+    </div>
+
+    <div class="questions-area" id="questions-container">
+
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q5</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列何種晶體，可同時作為數位放射攝影（ digital radiography, DR ）的捕獲元件（ capture element ）及耦合元件
+（ coupling element ）？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>NaI</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>CsI</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>GdOS</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>amorphous selenium （ a-Se ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-0')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-0">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q9</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          有關腕部 X 光 carpal tunnel projection 主要可以用來診斷下列何者骨折？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>hamate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>lunate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>3rd metacarpal bone</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>triquetrum</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-1')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-1">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q13</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者不屬於 biplane 血管造影儀的優點？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>減少顯影劑使用量</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>可產生類似 CT 的影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>同時得到兩個角度的影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>血管走向較易判斷</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-2')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-2">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列何者不具有特殊攝影中的功能性評估（ functional study ）？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>defecography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>VCUG</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>retrograde urography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>IVU</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-3')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-3">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q19</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          依循十日法則，下列何者是子宮輸卵管攝影（ HSG ）最適合的執行時間點？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>月經結束後第一至七天</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>月經開始後第一至七天</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>月經開始後第七至十天</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>月經結束後第七至十天</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-4')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-4">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          有關內視鏡逆行性膽胰管造影（ ERCP ）的適應症，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>總膽管結石</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>總膽管狹窄</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>胰臟頭部癌</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>急性膽囊炎</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-5')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-5">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q22</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列何者不是經皮穿肝膽道攝影術（ percutaneous transhepatic cholangiography ）常見之併發症？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肝出血</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>腎出血</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>氣胸</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>膽汁漏出</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-6')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-6">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q23</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          有關子宮動脈栓塞術（ uterine artery embolization ）的敘述，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>子宮動脈是髂內動脈（ internal iliac artery ）的分支</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>可使用於產後大出血病人之治療</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>可使用於有症狀的子宮肌瘤之治療</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>可使用於子宮內膜癌之治療</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-7')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-7">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q24</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列有關末梢靜脈置入中心導管（ peripherally inserted central catheter, PICC ）的敘述，何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>屬於介入性檢查</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>經周邊靜脈穿刺</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>可由超音波掃描或透視攝影指引</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>導管末端應置放於右心室</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-8')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-8">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列那一項檢查須由腎盂注射造影劑？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>順行性尿路攝影（ antegrade urography or pyelography ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>逆行性膀胱攝影（ retrograde cystography ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>逆行性尿道攝影（ retrograde urethrography ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>排尿膀胱尿道攝影（ voiding cystourethrography ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-9')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-9">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q43</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          在  phase contrast （ PC ） MR 血管攝影中，固定不動的組織在灰階相位影像是什麼顏色？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>白</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>灰</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>黑</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>黑、白、灰都有可能</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-10')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-10">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q46</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          如下圖，在這組 2D TOF MRA 上面的每一張影像，左邊的椎動脈都沒有訊號，下列何者為可能的結論？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="111-2_Q46_cropped.png" alt="Q46 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>可以確定是血管阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>可能有 turbulent flow</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>是因為 flow void</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>可能是逆向的 flow</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-11')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-11">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q47</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          如下圖，在放射性腦壞死的 MR spectroscopy （ MRS ）頻譜上， 1 ～ 1.5 ppm 的地方有相當寬的頻峰，通常是指
+下列何種代謝物？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>lipid / lactate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>glutamate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>choline</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>water</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-12')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-12">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q48</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何種 MR angiography 技術具有較快速、較不受 turbulent flow 影響且 signal-to-noise ratio （ SNR ）高的優勢？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>contrast-enhanced MRA</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>2D time-of-flight （ TOF ） MRA</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>3D time-of-flight （ TOF ） MRA</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>phase-contrast （ PC ） MRA</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-13')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-13">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q53</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何者為 inflow MRA 之優點？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>lower resolution</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>sensitive to slow flow</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>saturation of in-plane flow</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>venetian blind artifact</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-14')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-14">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="111">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>111年第二次</span>
+            <span>Q62</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          女性患者有癌症病史，肝臟超音波掃描時，發現多個病灶，且其邊緣呈現低回音性暈環（ hypoechoic
+halos ），根據下圖最有可能的診斷為何？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>轉移性肝癌（ liver metastasis ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>肝臟血管瘤（ hemangioma ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>肝臟局部結節性增生（ focal nodular hyperplasia ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>肝血腫（ liver hematoma ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-15')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-15">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q14</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          處理多重外傷患者之出血情形，依照病人生命跡象與受傷器官，有時候必須開刀，有時候必須進行經導管動
+脈栓塞術。若開刀與經導管動脈栓塞術必須接連進行，下列運送病人的策略何者較佳？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>送至  hybrid operation room</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>先送  operation room ，再送  angiography room</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>先送  angiography room ，再送  operation room</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>視情況決定先送  operation room 或  angiography room</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-16')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-16">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          Transarterial （ chemo ） embolization （ TAE/TACE ）對於治療 hepatocellular carcinoma （ HCC ）具有重要的角
+色，下列何者不屬於栓塞物質？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>gelfoam</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>bland or drug-eluting microsphere</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>Yittrium-90 microsphere</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>epirubicin</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-17')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-17">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q16</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者是進行肺動脈血管攝影時常用的導管入口？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>股靜脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>肺靜脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>肺動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>股動脈</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-18')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-18">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q18</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列那種導管較適用於腹主動脈血管攝影？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>辛克型（ Hinck ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>賽門型（ Simmons ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>豬尾型（ pigtail ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>眼鏡蛇型（ cobra ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-19')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-19">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q19</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          若患者實施 IVU 攝影時採取 LPO 擺位，則其主要攝影目的為何？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>右側腎臟正面影像，左側輸尿管遠離椎體影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>左側腎臟正面影像，右側輸尿管遠離椎體影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>右側輸尿管斜面影像，左側輸尿管貼近椎體影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>男性尿道排尿中影像</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-20')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-20">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q24</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          以穿刺股動脈進行介入性放射線檢查時，最不可能造成的併發症為何？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>動脈痙攣</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>假性動脈瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>器械在血管內斷裂</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>皮下氣腫</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-21')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-21">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列那一種膽道的影像學檢查，不需要注射顯影劑？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>PTC</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>T-tube cholangiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>ERCP</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>MRCP</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-22')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-22">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q37</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          患者接受  CT angiography 檢查，操作者使用 bolus tracking 造影追蹤技術，下圖白色圓圈處 ROI （ reigon of
+interest ）所指為何？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="112-1_Q37_cropped.png" alt="Q37 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肺動脈（ pulmonary artery ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>升主動脈（ ascending aorta ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>降主動脈（ descending aorta ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>右心室（ right ventricle ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-23')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-23">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q38</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          幼兒呼吸困難，胸部電腦斷層顯示肺動脈栓塞（ pulmonary embolism ）如下圖箭號處所示。此影像沿著病灶所
+在的血管長軸來呈現，是用了下列何種後處理技術？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="112-1_Q38_cropped.png" alt="Q38 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>multiplanar reconstruction （ MPR ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>volume rendering （ VR ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>surface rendering （ SR ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>minimum intensity projection （ MinIP ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-24')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-24">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q54</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何者是 echo planar imaging （ EPI ）的特性？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>可產生高解析度影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>掃描時間較傳統 MRI 掃描時間長</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>可用來進行 MRA 血管攝影檢查</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>影像易扭曲變形</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-25')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-25">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q61</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          關於肝臟病灶的超音波表現，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肝膿瘍（ liver abscess ）會因為病程不同而可能出現高或低回音</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>肝臟局部結節性增生（ focal nodular hyperplasia ）為高回音，故有時難與肝膿腫區分</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>肝腫瘤可向鄰近正常的肝組織產生壓擠</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>典型的肝臟小血管瘤常呈現均勻的低回音病灶</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-26')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-26">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第一次</span>
+            <span>Q80</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          DR 系統的跟效應（ heel effect ）假影，可經下列那一項數位影像處理消除？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>照野平坦化（ flatfielding ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>訊號內插修正（ signal interpolation ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>改變窗寬（ window width ）與窗高（ window level ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>調整補償電壓（ offset voltage ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-27')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-27">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q12</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          進行胸部一般放射診斷攝影時，欲使心臟與胸椎在影像中重疊部分最少，應使用下列何種方式？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>AP lordotic projection</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>45° RPO position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>45° LPO position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>45° LAO position</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-28')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-28">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q13</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列敘述何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>transarterial embolization （ TAE ）可治療肝癌（ hepatocellular carcinoma ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>CT-guided drainage 可治療膽囊炎（ cholecystitis ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>MRI tractography 可以辨識血管疾病</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>vertebroplasty 可改善椎體壓迫性骨折的疼痛</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-29')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-29">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q14</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          可以用 arthrography 進行下列何種疾病診斷？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肩關節旋轉肌斷裂</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>骨頭腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>軟組織感染</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>骨折</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-30')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-30">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q18</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列那一項檢查的輻射劑量最低？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>chest x-ray</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>dual-energy x-ray absorptiometry （ DXA ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>lumbar spine x-ray</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>mammography</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-31')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-31">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q20</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          關於數位減影血管攝影（ digital subtraction angiography, DSA ）的敘述，下列何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腦部血管攝影不適用，因頭部易轉動</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>心臟血管攝影不適用，因心臟會跳動</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>骨盆腔血管攝影不適用，因輻射劑量太高</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>下肢血管攝影不適用，因範圍太大</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-32')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-32">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          實施子宮輸卵管攝影時，如果患者輸卵管沒有阻塞，則造影劑將會向那一個區域擴散？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>peritoneal cavity</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>retroperitoneal cavity</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>infraperitoneal cavity</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>thoracic cavity</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-33')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-33">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何種介入性手術，無需 X 光透視攝影下也可以施行？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>liver transarterial chemoembolization</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>antegrade ureteral stent insertion</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>meningioma transarterial embolization</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>percutaneous endoscopic gastrostomy</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-34')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-34">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q26</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列那一項檢查中無法同時進行介入性診療？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>endoscopic retrograde cholangiopancreatography （ ERCP ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>percutaneous transhepatic cholangiography and drainage （ PTCD ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>magnetic resonance cholangiopancreatography （ MRCP ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>T-tube cholangiography</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-35')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-35">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q32</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          腦部電腦斷層檢查重組影像，下列何者較不需要？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>CTA 3D 影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>bone window 影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>lung window 影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>soft tissue window 影像</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-36')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-36">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q34</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          下列何種檢查不適合用 CTDI （ computed tomography dose index ）作為輻射劑量評估？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肺部低劑量電腦斷層掃描（ low dose lung CT ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>腰椎電腦斷層掃描（ lumbar CT ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>腦部灌流電腦斷層掃描（ brain perfusion CT ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>下肢動脈電腦斷層掃描（  lower limb CTA ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-37')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-37">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q45</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          在急性腦梗塞的 MR spectroscopy （ MRS ）頻譜（ TE=270 msec ）上面，可看到一個明顯  lactate peak 在 1.3 ppm
+的地方，其形態為何？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>向上雙峰</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>向下雙峰</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>向上單峰</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>向下單峰</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-38')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-38">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q58</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何種磁振造影技術最不會使用到 EPI （ echo planar imaging ）脈衝序列？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腦功能性磁振造影（ functional MRI ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>對比增強磁共振血管造影（ contrast enhanced MRA ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>擴散張量影像（ diffusion tensor imaging ）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>血流灌注影像（ perfusion imaging ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-39')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-39">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="112">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>112年第二次</span>
+            <span>Q68</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          以超音波掃描急性膽囊炎的病人時，一般不會出現下列何種情形？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>膽囊壁厚度小於 2 mm</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>膽囊脹大，前後徑大於 4 cm</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>膽結石</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>墨菲氏徵象（ Murphy's sign ）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-40')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-40">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q13</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者對腹內膿腫而高燒的病人有幫助？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>影像導引切片術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>影像導引引流術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>影像導引注射術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>經導管動脈栓塞術</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-41')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-41">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q16</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          執行靜脈注射泌尿攝影（IVU）時，懷疑有下列何種疾病時，須加做解尿後膀胱攝影？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腎腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>輸尿管結石</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>腎外傷</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>攝護腺肥大</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-42')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-42">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q17</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          下列那種檢查或治療處置，不需使用薛丁格技術（Seldinger technique）？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>中央靜脈導管置放術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>數位減贅血管攝影術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>經皮穿肝膽囊引流術</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>電腦斷層血管攝影術</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-43')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-43">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q19</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          實施子宮輸卵管攝影（HSG）時，若病患影像顯示如下圖
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="113-1_Q19_cropped.png" alt="Q19 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>兩側輸卵管都無阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>右側遠端輸卵管阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>左側遠端輸卵管阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>兩側輸卵管都有阻塞</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-44')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-44">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q20</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下圖所顯示之大腸鋇劑攝影影像，患者採取那一種攝影姿勢及其主要目標是那一區域 
+下列何者不是施行乳房攝影時需壓迫患者乳房的主要原因 ？ 
+若病患影像顯示如下圖 ，則可能代表那一種結果 
+ 
+患者採取那一種攝影姿勢及其主要目標是那一區域 
+則可能代表那一種結果 ？ 
+患者採取那一種攝影姿勢及其主要目標是那一區域 ？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="113-1_Q20_cropped.png" alt="Q20 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>RPO 擺位、肝彎曲</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>RPO 擺位、脾彎曲</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>LPO 擺位、肝彎曲</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>LPO 擺位、脾彎曲</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-45')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-45">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          若想要以雙重攝影方式觀察升結腸的息肉
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>left lateral decubitus position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>right lateral decubitus position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>LPO position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>RPO position</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-46')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-46">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列有關小兒腸套疊（intussusception）的敘述，何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>病患通常有嚴重便秘，但是只有輕微腹痛</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>以空氣灌腸（air enema）不會有引起腸壁破裂的危險</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>可以用鋇劑灌腸（barium enema）治療</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>灌腸治療時，當造影劑到達盲腸（cecum），即能確定治療成功</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-47')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-47">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q26</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列何者通常無法以經皮膽道引流術（percutaneous transhepatic cholangiography and drainage, 
+PTCD）達到降低黃疸指數之目的？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>總膽管下端結石</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>壺腹（ampulla of Vater）腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>胰臟頭部腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>猛爆性肝炎</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-48')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-48">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q43</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          為了產生三維（3D）phase contrast（PC）MR 血管攝影，至少需要多少組圖像？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>2</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>4</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>6</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>8</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-49')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-49">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q46</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          下列何者的訊號通常在 MR spectroscopy（MRS）上是被壓抑下去的？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>lactate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>NAA</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>water</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>choline</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-50')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-50">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第一次</span>
+            <span>Q49</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          關於磁振造影之比吸收率（specific absorption rate, SAR）與病人參數的關係，下列敘述何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>比吸收率的單位是 Watt</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>比吸收率所設定之限制值以四肢造影最低</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>較高的磁場強度，掃描造影最可能產生較大的比吸收率</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>比吸收率與病人參數、病人導電度無關，但與磁振造影設備及技術有關</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-51')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-51">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q13</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者無法減少執行介入性放射診療操作者之輻射劑量？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>減少透視時間</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>增加與病人間的距離</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>使用鉛屏蔽</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>將球管轉向操作者</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-52')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-52">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下消化道攝影中，下列何者可觀察肝彎曲（hepatic flexure）？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>RAO與LPO</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>LAO與RPO</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>RAO與RPO</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>LAO與LPO</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-53')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-53">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q17</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          執行排尿膀胱尿道攝影（VCUG）的男性病患，應採何種姿勢最適當？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>AP</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>lateral</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>LPO</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>RPO</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-54')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-54">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q19</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          關於施行3D DSA檢查的敘述，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>球管固定，不需旋轉</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>對比劑只需注射一次</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>對比劑劑量通常比2D DSA高</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>輻射劑量通常比2D DSA高</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-55')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-55">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q20</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          使用4 Fr. 的導管做血管攝影時，若要使用股動脈鞘管（femoral sheath），最小需要多大的鞘管，4 Fr.
+的導管才得以置入?
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>3 Fr.</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>4 Fr.</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>5 Fr.</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>6 Fr.</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-56')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-56">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何種檢查，使用傳統血管攝影比數位減贅血管攝影（digital subtraction angiography, DSA）更為適
+合？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腦部血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>心臟血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>骨盆腔血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>上臂血管攝影</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-57')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-57">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q24</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          VCUG（voiding cystourethrography）造影劑的給與方式，下列何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>使用導尿管灌注進入膀胱</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>靜脈注射給與</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>動脈注射給與</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>以腎臟穿刺方式給與</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-58')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-58">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          血管攝影中，執行digital subtraction angiography（DSA）之目的，是使下列何者更清楚？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>骨頭</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>導管</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>導線</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>血管</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-59')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-59">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q26</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          目前最常使用chemoembolization來治療下列那一項腫瘤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>胃癌</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>卵巢癌</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>胰臟癌</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>肝癌</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-60')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-60">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q29</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          關於CT virtual endoscopy的敘述，下列何者最適當？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>使用CTA的概念</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>用於管狀構造</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>為2D影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>可看物體的外觀</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-61')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-61">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q33</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          腦部電腦斷層CTA檢查之適應症，下列何者最為正確？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腦動脈瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>腦內異物</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>腦內腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>腦膜炎</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-62')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-62">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q43</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          使用MRI身體線圈時，頭部MRI的平均 SAR（specific absorption rate）不得超過多少 W/kg？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>0.3</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>3</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>30</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>300</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-63')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-63">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="113">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>113年第二次</span>
+            <span>Q44</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何種方式無法得到大腦的靜脈影像？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>TOF MRA presaturation band 放頭的上方</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>3D phase contrast MRV</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>contrast-enhanced MRA, delayed phase</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>minimum intensity projection（MinIP）of susceptibility-weighted imaging（SWI）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-64')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-64">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者較適合雙頭血管攝影機？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腦部血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>肝臟血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>骨盆腔血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>下肢血管攝影</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-65')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-65">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q16</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          執行血管攝影時，常使用含內外針的薛丁格針（Seldinger needle）穿刺的薛丁格技術
+（Seldinger technique），以薛丁格針經皮膚穿刺進入動脈之後，其正確步驟先後順序應包括下
+列那三項？ ①從外針開口放入導線（wire）後移除外針　②從內針開口放入導管（catheter）後
+移除內針　③將導管套入導線並沿導線深入目標動脈　④將導線放入導管後深入目標動脈　⑤回抽
+並移除內針　⑥回抽並移除外針
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>⑤①③</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>⑥②④</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>⑤①④</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>⑥②③</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-66')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-66">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q17</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者不是導致腹部數位減贅血管攝影（digital subtraction angiography, DSA）檢查影像品
+質變差的原因？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>使用非離子性對比劑</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>對比劑注射速率和注射總量不足</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>檢查時病人躁動</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>檢查時病人無法憋氣</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-67')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-67">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q18</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          進行頭頸部血管攝影時，將導管置於內頸動脈（internal carotid artery）內注射對比劑所取得
+的影像，在正常的情況下可看到下列那條動脈？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>眼動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>顏面動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>上頜動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>枕動脈</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-68')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-68">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          TIPS是在那二條血管間做一通道？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>門靜脈、肝動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>門靜脈、肝靜脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>門靜脈、脾動脈</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>肝靜脈、肝動脈</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-69')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-69">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q22</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          患者接受大腸鋇劑灌腸（barium enema）攝影的結果如下圖，最可能是下列何種疾病？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="114-1_Q22_cropped.png" alt="Q22 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腸套疊</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>惡性腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>腸扭轉</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>腸炎</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-70')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-70">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          懷疑升結腸出血而接受血管攝影檢查，如發現出血點，最可能的血管供應來自下列何者？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>腹腔動脈幹（celiac trunk）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>上腸繫膜動脈（superior mesenteric artery）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>下腸繫膜動脈（inferior mesenteric artery）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>內髂動脈（internal iliac artery）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-71')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-71">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q26</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          對於攝護腺切片（prostate biopsy），目前最常使用之定位影像工具為：
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>CT</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>MRI</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>transrectal ultrasound</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>fluoroscopy</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-72')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-72">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第一次</span>
+            <span>Q59</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          水（bulk water）屬下列何種物質？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>diamagnetic</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>paramagnetic</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>superparamagnetic</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>ferromagnetic</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-73')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-73">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q12</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列有關骨質密度測定的描述，何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>quantitative computed tomography通常選擇脊椎T12至L5中2-3節椎體</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>quantitative ultrasound一般選擇脊椎L1至L4</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>quantitative dual-energy X-ray absorptiometry一般選擇脊椎L1至L4</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>quantitative dual-energy X-ray absorptiometry可選擇股骨（femur）近端</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-74')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-74">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q14</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者無法減少血管造影期間患者的劑量？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>精確的使用collimation</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>影像增強器（image intensifier）和患者之間的距離最小化</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>X射線源與患者之間的距離最小化</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>使用圖像保留（last image hold）之類的功能</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-75')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-75">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          施行肝臟血管攝影檢查時發覺透視影像太黑，下列敘述何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>調整table使目標置於影像中央位置</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>調整collimator以放大FOV</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>調整frame rate</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>調整檢查室燈光</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-76')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-76">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q16</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者是血管攝影使用含碘對比劑中相對較佳的選擇？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>非離子性高滲透壓</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>非離子性低滲透壓</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>離子性高滲透壓</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>離子性低滲透壓</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-77')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-77">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q18</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何種腦血管疾病在做血管攝影檢查時，較需要提高每秒顯示幀數（frames per second,
+FPS）？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>動脈瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>靜脈竇栓塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>缺血性中風</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>動靜脈畸形</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-78')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-78">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q19</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          於IVU攝影時，在注射後15分鐘發現如下圖影像，下列那一種處理方式可能性最低？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="114-2_Q19_cropped.png" alt="Q19 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>先依標準時間完成攝影，再請醫師決定</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>先追加造影劑10 mL，再依時間攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>等候30 分鐘後，再繼續攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>立即請醫師決定下一張所需延後攝影時間</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-79')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-79">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          靜脈注射泌尿道攝影（IVU）中，不同時間點攝影之目的，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>注射造影劑前：評估泌尿道結石</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>注射後5分鐘：評估腎盂顯影狀況</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>注射後10分鐘：評估腎盂及輸尿管顯影狀況</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>注射後30分鐘：評估尿道排尿狀況</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-80')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-80">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q23</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          有關雙能X光吸收測量儀（dual-energy X-ray absorptiometry）測量骨質密度的敘述，下列何者
+正確？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>測量股骨的骨質密度時，應使受檢者的脊椎與下肢伸直成一直線</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>測量股骨的骨質密度時，應使受檢者的下肢伸直並向內轉約15至20度</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>測量腰椎的骨質密度時，應使受檢者的下肢伸直並向外轉約15至20度</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>測量股骨的骨質密度時，應使受檢者的膝蓋抬高並彎曲約60至90度</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-81')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-81">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q24</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          有關膝關節攝影（knee arthrography）的敘述，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>膝關節之姿勢會因不同的檢查方法而異</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>中心線宜對準半月板，每20度攝影一張</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>兩側半月板極易辨識，無需用鉛字註明</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>半月板應置於照野中心區</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-82')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-82">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下列何種膽道攝影無需使用造影劑即可呈現膽道？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>CT cholangiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>ERCP</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>PTC</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>MRCP</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-83')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-83">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q26</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列何者為肝癌血管栓塞術最主要的禁忌？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>肝癌腫瘤破裂</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>多發性肝癌腫瘤</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>門靜脈主幹栓塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>病人貧血</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-84')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-84">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q43</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          Gadolinium顯影劑增強MR血管攝影，臨床上最常使用下列那種方法顯示？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>maximum intensity projection（MIP）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>minimal intensity projection（MinIP）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>surface rendering</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>fiber trajectory</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-85')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-85">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q54</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          下列何者可發射射頻（RF），也能接收射頻？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>shimming coil</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>endorectal coil</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>birdcage coil</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>breast coil</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-86')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-86">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q63</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          右上腹部超音波掃描時，發現一囊狀構造橫徑超過4公分，壁厚超過3公釐，內有高回音結構且具有
+後側音影（acoustic shadowing），以及陽性超音波墨菲氏徵象（positive sonographic
+Murphy's sign），下圖最有可能的診斷為何？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>急性結石性膽囊炎（acute calculous cholecystitis）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>急性無結石性膽囊炎（acute acalculous cholecystitis）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>急性氣腫性膽囊炎（acute emphysematous cholecystitis）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>膽結石性腸阻塞（gallstone ileus）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-87')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-87">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="114">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>114年第二次</span>
+            <span>Q77</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          影像對位（image registration）的技術中，下列何者不是剛體變換（rigid transformation）所
+需的要件？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>參考影像（reference image）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>平移（translation）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>旋轉（rotation）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>變形（warp）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-88')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-88">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q14</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          病人從股動脈穿刺的血管攝影沒有辦法成功，從肱動脈穿刺的主動脈血管攝影如下圖，診斷應為下列何者？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="115-1_Q14_cropped.png" alt="Q14 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>遠端主動脈阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>腎臟的動靜脈畸型</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>腹腔動脈阻塞</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>上腸繫膜動脈阻塞</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-89')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-89">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q15</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列選項何者較不可能為血管攝影（catheter angiography）的併發症？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>穿刺處血腫</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>肝臟衰竭</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>對比劑過敏</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>導管或是導線的穿刺傷害</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-90')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-90">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q17</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          關於關節腔攝影檢查（Arthrography）的敘述，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>通常需搭配靜脈注射含碘對比劑</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>可搭配空氣進行雙重對比（double contrast）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>如需搭配MRI 檢查，對比劑需混合含Gd 對比劑同時進行施打</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>除透視攝影檢查外，通常也會進行傳統素片 X光攝影</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-91')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-91">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q18</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          實施大腸鋇劑造影（barium enema）檢查前，病人須採取下列那一個姿勢，可讓醫護人員放置 rectal tip？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>semiprone position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>decubitus position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>reverse Trendelenburg position</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>prone position</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-92')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-92">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q20</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          有關腸套疊（intussusception）的敘述，下列何者錯誤？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>當懷疑腸穿孔時，應立即使用鋇劑灌腸檢查</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>可以使用鋇劑灌腸幫助復位</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>灌腸桶與檢查台距離約為3 英呎（約90公分）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>好發於幼兒患者</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-93')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-93">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q21</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          在選擇適合的導線（guidewires）時，下列何者是導線在血管攝影程序中最常被採用的項目？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>穿刺血管壁，以建立通路</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>支撐導管進入狹窄或彎曲的血管</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>取代導管來輸送顯影劑</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>直接進行血管栓塞治療</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-94')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-94">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q22</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          在 DSA 影像處理中，hybrid subtraction（混合減影）技術的主要目的為何？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>減少影像儲存空間</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>增強血管顯影，並降低運動偽影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>減少 X 光劑量</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>提高影像對比度，但會增加偽影</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-95')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-95">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q25</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          在直接擷取式數位X 光攝影（DR）系統中，下列何者最常用來將離體輻射（remnant radiation）轉換為電訊
+號？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>PSP 晶體</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>碘化銫（cesium iodide）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>非晶矽（amorphous silicon）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>非晶硒（amorphous selenium）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-96')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-96">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="SPECIAL" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q27</span>
+          </div>
+          <span class="badge badge-special">其他特殊攝影與非血管穿刺引流</span>
+        </div>
+        <div class="q-body">
+          下圖為何種檢查、那一側的集尿系統有問題？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="115-1_Q27_cropped.png" alt="Q27 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>intravenous urography（IVU）、left</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>intravenous urography（IVU）、right</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>voiding cystourethrography（VCUG）、left</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>voiding cystourethrography（VCUG）、right</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-97')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-97">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q32</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          關於 CT 血管攝影（CT angiography, CTA）的技術與應用，下列何者正確？
+        </div>
+    
+        <div class="options-grid" data-correct="B">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>CTA 掃描無需使用對比劑，因為血管可以在標準CT影像中清楚顯示</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>CTA 常用於診斷動脈瘤、肺栓塞與主動脈剝離，能夠提供血管結構與病變的影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>由於血管具有較高的X射線吸收率，CTA掃描不需要特殊的後處理技術來增強影像</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>CTA 只能用於頭頸部血管成像，不適用於腹部或冠狀動脈的評估</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-98')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-98">
+          <div class="ans-badge">B</div>
+          <div>正確答案為 B。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q46</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          承上題，下列何者非適當的進一步檢查？
+        </div>
+    
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>CT angiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>MR angiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>catheter angiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>RBC scan for bleeding point</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-99')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-99">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q56</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          磁振造影可提供許多種血管攝影（angiography）的波序技術，下列何者不是磁振造影的血管攝影技術？
+        </div>
+    
+        <div class="options-grid" data-correct="A">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>靜脈注射非離子含碘對比劑之血管攝影</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>time-of-flight（TOF）angiography</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>phase-contrast angiography（PCA）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>arterial spin labeling（ASL）angiography</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-100')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-100">
+          <div class="ans-badge">A</div>
+          <div>正確答案為 A。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="CTA" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q58</span>
+          </div>
+          <span class="badge badge-cta">電腦斷層血管攝影 (CTA)</span>
+        </div>
+        <div class="q-body">
+          60 歲男性，臨床表現為言語困難和步態不穩。下圖 CTA 影像中箭頭所指為何種狀況？
+        </div>
+    
+        <div class="diagram-container">
+          <img class="diagram-img" src="115-1_Q58_cropped.png" alt="Q58 Diagram" loading="lazy">
+        </div>
+        
+        <div class="options-grid" data-correct="D">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>大腦前動脈栓塞（occlusion of the anterior cerebral artery）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>頸腦動脈栓塞（occlusion of the carotid cerebral artery）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>大腦中動脈栓塞（occlusion of the middle cerebral artery）</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>基底動脈栓塞（occlusion of the basilar artery）</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-101')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-101">
+          <div class="ans-badge">D</div>
+          <div>正確答案為 D。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="MRA" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q61</span>
+          </div>
+          <span class="badge badge-mra">磁振血管造影 (MRA)</span>
+        </div>
+        <div class="q-body">
+          下列何種掃描波序，最適合使用在magnetic resonance angiography？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>MR spectroscopy</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>blood oxygenation level dependent</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>gradient echo</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>turbo spin echo</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-102')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-102">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q74</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          下列可發生游離輻射之設備中，何者不須擬訂輻射醫療曝露品質保證計畫？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>乳房 X 光攝影儀</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>心導管或血管攝影用 X光機</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>一般 X 光機</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>X 光模擬定位儀</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-103')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-103">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+      <div class="q-card" data-category="ANGIO" data-year="115">
+        <div class="q-header">
+          <div class="q-meta">
+            <span>115年第一次</span>
+            <span>Q78</span>
+          </div>
+          <span class="badge badge-angio">傳統血管攝影與介入診療</span>
+        </div>
+        <div class="q-body">
+          關於遠距放射線學（teleradiology）最主要的應用為下列何者？
+        </div>
+    
+        <div class="options-grid" data-correct="C">
+    
+          <div class="opt-card" data-prefix="A" onclick="checkOption(this, 'A')">
+            <span class="opt-prefix">A</span>
+            <span>遠端訓練放射師操作儀器</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="B" onclick="checkOption(this, 'B')">
+            <span class="opt-prefix">B</span>
+            <span>人工智慧協助X光機參數調整</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="C" onclick="checkOption(this, 'C')">
+            <span class="opt-prefix">C</span>
+            <span>在遠端位置進行影像判讀</span>
+          </div>
+        
+          <div class="opt-card" data-prefix="D" onclick="checkOption(this, 'D')">
+            <span class="opt-prefix">D</span>
+            <span>使用機械手臂進行血管攝影穿刺</span>
+          </div>
+        
+        </div>
+        <div class="action-bar">
+          <button class="btn-ans" onclick="toggleAnswer('q-104')">顯示答案與解析</button>
+        </div>
+        <div class="ans-reveal" id="q-104">
+          <div class="ans-badge">C</div>
+          <div>正確答案為 C。請對照上述高亮選項複習相關觀念。</div>
+        </div>
+      </div>
+    
+    </div>
+  </main>
+</div>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <img class="lightbox-img" id="lightbox-img" src="" alt="Zoomed Diagram">
+</div>
+
+<script>
+  // Filter state
+  let currentCategory = 'ALL';
+  let currentYear = 'ALL';
+  let searchQuery = '';
+
+  // Theme support
+  const themeToggle = document.getElementById('theme-toggle');
+  themeToggle.addEventListener('click', () => {
+    const isDark = document.body.getAttribute('data-theme') === 'dark';
+    document.body.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    themeToggle.innerHTML = isDark ? `
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+      </svg>
+      切換深色模式
+    ` : `
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M14 12a2 2 0 11-4 0 2 2 0 014 0z"/>
+      </svg>
+      切換淺色模式
+    `;
+  });
+
+  // Lightbox functionality
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightbox-img');
+  
+  document.querySelectorAll('.diagram-img').forEach(img => {
+    img.addEventListener('click', (e) => {
+      e.stopPropagation();
+      lightboxImg.src = img.src;
+      lightbox.classList.add('visible');
+    });
+  });
+
+  function closeLightbox() {
+    lightbox.classList.remove('visible');
+  }
+
+  // Interactive Question Actions
+  function checkOption(card, prefix) {
+    const grid = card.parentElement;
+    if (grid.classList.contains('answered')) return; // Prevent multiple clicks
+    
+    const correctPrefix = grid.getAttribute('data-correct');
+    
+    grid.classList.add('answered');
+    
+    const cards = grid.querySelectorAll('.opt-card');
+    cards.forEach(c => {
+      const p = c.getAttribute('data-prefix');
+      if (p === correctPrefix) {
+        c.classList.add('correct');
+      } else if (p === prefix) {
+        c.classList.add('wrong');
+      }
+    });
+
+    // Automatically reveal the answer box
+    const cardParent = grid.parentElement;
+    const revealBox = cardParent.querySelector('.ans-reveal');
+    revealBox.classList.add('visible');
+  }
+
+  function toggleAnswer(id) {
+    const box = document.getElementById(id);
+    const grid = box.parentElement.querySelector('.options-grid');
+    const correctPrefix = grid.getAttribute('data-correct');
+    
+    box.classList.toggle('visible');
+    
+    // Highlight correct answer in options
+    const cards = grid.querySelectorAll('.opt-card');
+    cards.forEach(c => {
+      const p = c.getAttribute('data-prefix');
+      if (p === correctPrefix) {
+        c.classList.toggle('correct', box.classList.contains('visible'));
+      }
+    });
+  }
+
+  // Filters logic
+  const categoryFilters = document.getElementById('category-filters');
+  const yearFilters = document.getElementById('year-filters');
+  const searchBar = document.getElementById('search-bar');
+  const cards = document.querySelectorAll('.q-card');
+
+  categoryFilters.addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-btn');
+    if (!btn) return;
+    categoryFilters.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentCategory = btn.getAttribute('data-category');
+    filterQuestions();
+  });
+
+  yearFilters.addEventListener('click', (e) => {
+    const btn = e.target.closest('.filter-btn');
+    if (!btn) return;
+    yearFilters.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentYear = btn.getAttribute('data-year');
+    filterQuestions();
+  });
+
+  searchBar.addEventListener('input', (e) => {
+    searchQuery = e.target.value.toLowerCase().trim();
+    filterQuestions();
+  });
+
+  function filterQuestions() {
+    cards.forEach(card => {
+      const cat = card.getAttribute('data-category');
+      const year = card.getAttribute('data-year');
+      const bodyText = card.querySelector('.q-body').innerText.toLowerCase();
+      const optionsText = Array.from(card.querySelectorAll('.opt-card span:last-child')).map(s => s.innerText.toLowerCase()).join(' ');
+      
+      const matchCat = (currentCategory === 'ALL' || cat === currentCategory);
+      const matchYear = (currentYear === 'ALL' || year === currentYear);
+      const matchSearch = (searchQuery === '' || bodyText.includes(searchQuery) || optionsText.includes(searchQuery));
+      
+      if (matchCat && matchYear && matchSearch) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+</script>
+</body>
+</html>
